@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student personal portfolio showcasing education, skills and projects.">
+  <title>MyPortfolio | Student Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">My<span>Portfolio.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme" title="Switch theme">☀️</button>
+    </nav>
+  </header>
+ 
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1><span class="your-name">Aniket</span><br><span class="accent">Student & Aspiring Developer</span></h1>
+        <p class="hero-text">I am a student who enjoys learning technology, building useful projects and turning ideas into reality.</p>
+        <div class="hero-actions">
+          <a class="btn primary-btn" href="#projects">Explore My Work</a>
+          <a class="btn secondary-btn" href="#contact">Contact Me</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="profile-ring">
+          <div class="profile-placeholder">YN</div>
+        </div>
+        <div class="floating-card"><span class="status-dot"></span> Always learning</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span class="accent">Me</span></h2>
+      </div>
+      <div class="about-card">
+        <p>Hi! I am <strong>Aniket</strong>, a student interested in web development and technology. I like exploring new tools, improving my problem-solving skills and creating projects that solve everyday problems.</p>
+        <p>My current goal is to strengthen my programming fundamentals and gain practical experience by building more projects.</p>
+        <div class="about-facts">
+          <div><span class="fact-label">Course</span><strong>Computer Science Engineering</strong></div>
+          <div><span class="fact-label">Location</span><strong>Kashipur, India</strong></div>
+          <div><span class="fact-label">Interest</span><strong>Web Development</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading">
+        <p class="eyebrow">MY LEARNING JOURNEY</p>
+        <h2>My <span class="accent">Education</span></h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <span class="date">2026 – Present</span>
+            <h3>Computer Science Engineering / Diploma</h3>
+            <p>Uttarakhand Goverment Institute Of Polytechnic</p>
+            <p class="muted"></p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <span class="date">2024 – 2025</span>
+            <h3>Secondary (Class X)</h3>
+            <p>Goverment Inter College Pratappur</p>
+            <p class="muted">CBSE</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I AM LEARNING</p>
+        <h2>My <span class="accent">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card"><div class="skill-top"><h3>HTML</h3><span>Beginner</span></div><div class="skill-track"><span style="width:75%"></span></div></div>
+        <div class="skill-card"><div class="skill-top"><h3>CSS</h3><span>Beginner</span></div><div class="skill-track"><span style="width:65%"></span></div></div>
+        <div class="skill-card"><div class="skill-top"><h3>JavaScript</h3><span>Learning</span></div><div class="skill-track"><span style="width:45%"></span></div></div>
+        <div class="skill-card"><div class="skill-top"><h3>Computer Basics</h3><span>Good</span></div><div class="skill-track"><span style="width:80%"></span></div></div>
+      </div>
+      <p class="small-note">Edit the skill labels and progress values to accurately reflect your current abilities.</p>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I HAVE BUILT</p>
+        <h2>My <span class="accent">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-icon">⌘</div>
+          <p class="project-type">WEB DEVELOPMENT</p>
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive website to introduce myself and showcase my education, skills and projects.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a href="#contact" class="project-link">Ask about this project ↗</a>
+        </article>
+        <article class="project-card">
+          <div class="project-icon">✓</div>
+          <p class="project-type">PRODUCTIVITY</p>
+          <h3>Study Timer</h3>
+          <p>A simple study-time tracker concept designed to help learners organize focused study sessions.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a href="#contact" class="project-link">Ask about this project ↗</a>
+        </article>
+        <article class="project-card">
+          <div class="project-icon">▦</div>
+          <p class="project-type">BEGINNER PROJECT</p>
+          <h3>More Projects Coming Soon</h3>
+          <p>I am continuously practising and plan to add more projects as I learn new technologies.</p>
+          <div class="tags"><span>Learning</span><span>Practice</span></div>
+          <a href="#contact" class="project-link">Connect with me ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Contact <span class="accent">Me</span></h2>
+      </div>
+      <div class="contact-card">
+        <div>
+          <h3>Have a question or opportunity?</h3>
+          <p class="muted">You can reach me using the details below.</p>
+          <p class="contact-detail">✉ <a id="emailLink" href="mailto:your.email@example.com">Aniket16888@gmail.com</a></p>
+          <p class="contact-detail">⌖ Kashipur, India</p>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <label for="visitorName">Your name</label>
+          <input id="visitorName" name="visitorName" type="text" placeholder="Enter your name" required>
+          <label for="visitorEmail">Your email</label>
+          <input id="visitorEmail" name="visitorEmail" type="email" placeholder="Enter your email" required>
+          <label for="visitorMessage">Message</label>
+          <textarea id="visitorMessage" name="visitorMessage" rows="4" placeholder="Write your message..." required></textarea>
+          <button class="btn primary-btn" type="submit">Open email app</button>
+          <p class="form-note" id="formNote">This form opens your email application; it does not send or store messages itself.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Aniket. Made with HTML, CSS & JavaScript.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
